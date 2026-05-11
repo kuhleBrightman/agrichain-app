@@ -1,0 +1,164 @@
+:root {
+  --agri-green: #2E7D32;
+  --agri-yellow: #FBC02D;
+  --agri-white: #FFFFFF;
+  --agri-black: #121212;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--agri-white);
+  color: var(--agri-black);
+  line-height: 1.6;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+  background-color: var(--agri-white);
+  color: var(--agri-black);
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--agri-green);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.header h1 { 
+  margin: 0; 
+  font-size: 1.8rem;
+  color: var(--agri-green);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.badge {
+  background-color: var(--agri-yellow);
+  color: var(--agri-black);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: var(--agri-white);
+  /* Creates a subtle, modern dot pattern using the primary green */
+  background-image: radial-gradient(rgba(46, 125, 50, 0.08) 2px, transparent 2px);
+  background-size: 30px 30px;
+}
+
+.hero-section h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  margin-top: 0;
+  font-weight: 800;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  color: rgba(18, 18, 18, 0.7); /* Translucent black for softer text */
+}
+
+/* BUTTON */
+.cta-button {
+  background-color: var(--agri-green);
+  color: var(--agri-white);
+  border: 2px solid var(--agri-green);
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 15px rgba(46, 125, 50, 0.2);
+}
+
+.cta-button:hover {
+  background-color: var(--agri-white);
+  color: var(--agri-green);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px rgba(46, 125, 50, 0.3);
+}
+
+/* FEATURES SECTION */
+.features-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px 5%;
+  background-color: var(--agri-black);
+  color: var(--agri-white);
+  flex-wrap: wrap;
+  flex-grow: 1;
+}
+
+.feature-card {
+  background-color: rgba(255, 255, 255, 0.05); 
+  padding: 40px 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Yellow accent bar on top of cards */
+.feature-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background-color: var(--agri-yellow);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--agri-green);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 { 
+  color: var(--agri-white); 
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  margin-top: 0;
+}
+
+.feature-card p {
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FOOTER */
+.footer {
+  background-color: var(--agri-black);
+  color: rgba(255, 255, 255, 0.4);
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+}
